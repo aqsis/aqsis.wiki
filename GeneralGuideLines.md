@@ -7,7 +7,7 @@
 So, you've identified a simple problem, and you're about to post a message to the mailing list to let us know … well hold on there, buckaroo! Have you considered just submitting a patch?
 
 1. If you have the skills to identify what broke, you have the skills to write a patch.
-2. A patch is a concise description of your proposed change; in fact, it may take less effort to create a patch than to describe the problem in e-mail - “a patch is worth a thousand words”.
+2. A patch is a concise description of your proposed change; in fact, it may take less effort to create a patch than to describe the problem in e-mail - "a patch is worth a thousand words".
 3. Reduces the workload for other developers. Your patch may be trivial, but it's more efficient when you create it - another developer has to take time to understand your description of the problem, formulate a fix, build, and test it - this time adds-up quickly.
 4. Your issue may be platform, distribution, or machine-specific. Give developers *some* credit - most have a preferred platform where they do the majority of their work - if they haven't already identified and addressed your problem, it's quite likely that they've never seen it. Asking that person to make platform-specific changes on your behalf is counterproductive, since they have no way of testing those changes and are "flying blind".
 5. It'll make you feel good.
