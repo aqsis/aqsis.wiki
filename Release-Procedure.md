@@ -18,7 +18,7 @@
   * `git commit -am “Update version for release”`
   * `git push origin version1.2`
 7. Trigger build, either locally or via build server. Note that a new configuration for the branch will need to be setup on the build server before building from there.
-8. Package distributions and make available to public. [1](#fn1))
+8. Package distributions and make available to public. [1\)](#fn1)
 9. Generate a **summary** list for public distribution.
   * Get a Git log of all changes since the last release. If there was no previous release of the same type since a release of the parent type, use the previous parent type release. i.e. for release 1.2.1, the log should be from the point of release of 1.2, while 1.2.2 should be from 1.2.1, or 1.4, should be from 1.2.
   * Manually edit the changes list to include only changes that are relevant to an end user.
@@ -41,4 +41,4 @@
 
 ***
 
-<a id="#fn1">1</a>) need more information for different distribution mechanisms here
+<a id="#fn1">1\)</a> need more information for different distribution mechanisms here
