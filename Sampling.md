@@ -125,6 +125,8 @@ Issues still remain as to how to implement DoF on top of this (the existing proc
 
 ***
 
+> **NOTE:** Code references are outdated
+
 <a name="fn1">1)</a> [occlusion.h](../blob/master/libs/core/occlusion.h)
 
 <a name="fn2">2)</a> [occlusion.cpp](../blob/master/libs/core/occlusion.cpp)@CqOcclusionTree::SampleMPG
