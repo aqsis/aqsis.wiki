@@ -72,7 +72,7 @@ One method to solve the cracking problem is to always use binary dicing and then
 
 Alternatively, one can shift the extraneous vertices to match the nearest vertex of the neighbouring patch. This would require updating the u,v coordinates of the shifted vertices and introduces degenerate quads which may not be desirable for certain shading functions. Also, constraining dicing rates to always be a power of 2 introduces inefficiency as one can often get away with fewer shading calculations without introducing shading artefacts.
 
-![Crack Solution 3](http://lab.aqsis.co/_media/dev/crack_solution_3.jpg)crack_solution_3.jpg
+![Crack Solution 3](http://lab.aqsis.co/_media/dev/crack_solution_3.jpg)
 
 Another possible solution is to allow shared edges between adjacent patches to be diced independent of the patch interior. Stitching triangles can then be added to zip the edges to the patches. This will handle a wider variety of dicing rates with the extra expense of having to shade and sample triangles in addition to quads. Unfortunately, this method has a fatal flaw. It assumes that for each of the four shared edges of a patch, there will always be no more than one neighbouring patch. This simply cannot be guaranteed. The neighbouring patch may not be diceable so will be further subdivided. Furthermore, should a shared edge dicing rate not be a power of 2, there will be problems with establishing adequate bounds on the zipper triangles without first establishing the dicing rate of all neighbouring patches.
 
