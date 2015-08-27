@@ -41,4 +41,4 @@
 
 ***
 
-<a id="#fn1">1\)</a> need more information for different distribution mechanisms here
+<a name="fn1">1\)</a> need more information for different distribution mechanisms here
