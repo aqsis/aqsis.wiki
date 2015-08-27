@@ -1,5 +1,4 @@
-# Coding Style Guidelines
-## File Naming Convention
+# File Naming Convention
 
 To avoid any problems with non-case sensitive filesystems, such as Windows, all filenames should follow the following rules where possible. The only allowable exception is for files sourced from a third-party that are not under the direct control of the project, such as header files for a third-party library.
 
@@ -8,15 +7,15 @@ To avoid any problems with non-case sensitive filesystems, such as Windows, all 
 3. All C source files will use the extension **.c**
 4. All C++ source files will use the extension **.cpp**
 
-## Style guidelines
+# Style guidelines
 
 The following sections are a brief rundown of some parts of the aqsis coding conventions. It's important to also inspect the example code which contains extra information missing here.
 
-### Naming Conventions
+## Naming Conventions
 
 All code written specifically for the Aqsis project should use the following common naming convention for code elements.
 
-#### Name prefixes
+### Name prefixes
 
 Reading the aqsis codebase, you will notice the common occurrence of the prefixes, **Cq**, **Sq**, **Eq**, **Tq**, **Iq**, **Xq**, and **m_**. These prefixes are applied to:
 
@@ -28,7 +27,7 @@ Reading the aqsis codebase, you will notice the common occurrence of the prefixe
 * **Xq** All exceptions
 * **m_** All private class member data (note: classes should **not** have public member data!)
 
-#### Naming of types, member data etc.
+### Naming of types, member data etc.
 
 Apart from the prefixes described above, the remainders of names should adhere to the following policies:
 
@@ -39,7 +38,7 @@ Apart from the prefixes described above, the remainders of names should adhere t
 
 > No form of Hungarian Notation will be used!
 
-#### Examples
+### Examples
 
 Here are some examples adhering to the above conventions:
 
@@ -51,7 +50,7 @@ Here are some examples adhering to the above conventions:
 * Class member data: `m_pointerToData`
 * Member function: `pointerToData()`
 
-### Indenting, bracket placement
+## Indenting, bracket placement
 
 Please read the example code linked above for a fairly complete guide to the accepted bracket placement and indenting style.
 
@@ -65,7 +64,7 @@ The style file for the Aqsis project may be found under (../blob/master/doc/guid
 * Indent switches so that the 'case' statements are indented
 * Indent cases so that the code block is indented from the case statement
 
-### Style guildlines as example code
+## Style guildlines as example code
 
 Example code following the style guidelines is included in the aqsis SVN repository. For convenience it is listed inline:
 
