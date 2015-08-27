@@ -14,23 +14,23 @@ Performance based information details how much resources the process of renderin
 
 ### Data Based Metrics
 
-1 Number of GPrims in scene
-2 Number of GPrims generated
-3 Number of GPrims occlusion culled
-4 Number of GPrims diced/shaded
+1. Number of `GPrims` in scene
+2. Number of `GPrims` generated
+3. Number of `GPrims` occlusion culled
+4. Number of `GPrims` diced/shaded
   * Note: this equates to the number of grids generated
-5 Grid size statistics (0–>8, 9–>16 etc.)
-6 Number of micropolygons produced
-7 Number of micropolygons sampled
-8 Number of micropolygons occlusion culled
-9 Number of micropolygons backface culled
-  * Note: produced-(sampled+occlusion culled+backface culled) = visibility culled
-10 Average micropolygon boundary size
+5. Grid size statistics (0–>8, 9–>16 etc.)
+6. Number of micropolygons produced
+7. Number of micropolygons sampled
+8. Number of micropolygons occlusion culled
+9. Number of micropolygons backface culled
+  * Note: _produced-(sampled+occlusion culled+backface culled)_ = visibility culled
+10. Average micropolygon boundary size
   * Note: includes alterations for motion blur and depth of field
-11 Number of sample checks
+11. Number of sample checks
   * Note: different from above, as each micro-polygon may be tested against many samples
-12 Number of sample hits
-13 Max, min, average depth of sample hit list
+12. Number of sample hits
+13. Max, min, average depth of sample hit list
 
 ### Performance Based Metrics
 
