@@ -23,9 +23,9 @@ Sample points (in both approaches) are primarily recorded within **`CqImagePixel
 
 First, the range of pixels in **X** & **Y** are calculated for the bound of the MP, then for each pixel, we determine if a bound edge intersects that pixel. If so, we calculate the range of sample areas that the MP includes within the pixel, and check those samples only. For each sample point within the pixel, we check first to see if the actual sample point is contained within the MP bound, and if so, we do a point in polygon check against the MP points proper. As before, if the test passes, the MP data is stored as a valid hit on the sample point for later processing.
 
-[Figure 1.](#MP-sampling-rewrite) Shows an example of this process, the MP is shown overlaid onto a 2×2 pixel area of the current bucket. The pixels are divided into 2×2 samples, and each sample region is further divided into 2×2 subsample regions (see [sampling](Sampling) for more information on this). The scan approach would identify the 2×2 pixels as potentially containing the MP, as the MP bound touches all 4. The pixels would be processed in the order A, B, C, D. Pixel A would show that the MP might contribute to all 4 sample regions, pixel B, just the two left-most sample regions, pixel C just the two top-most regions, and pixel D just the top left region. The hit testing would identify 7 actual sample hits for this MP.
+[Figure 1.](#fig1) Shows an example of this process, the MP is shown overlaid onto a 2×2 pixel area of the current bucket. The pixels are divided into 2×2 samples, and each sample region is further divided into 2×2 subsample regions (see [sampling](Sampling) for more information on this). The scan approach would identify the 2×2 pixels as potentially containing the MP, as the MP bound touches all 4. The pixels would be processed in the order A, B, C, D. Pixel A would show that the MP might contribute to all 4 sample regions, pixel B, just the two left-most sample regions, pixel C just the two top-most regions, and pixel D just the top left region. The hit testing would identify 7 actual sample hits for this MP.
 
-![MP sampling rewrite](http://lab.aqsis.co/_media/dev/mp_sampling_rewrite1.png)
+<a name="fig1"></a>![MP sampling rewrite](http://lab.aqsis.co/_media/dev/mp_sampling_rewrite1.png)
 Figure 1
 
 ## Lifetime of a Micropolygon
