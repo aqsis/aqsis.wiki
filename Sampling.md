@@ -21,6 +21,7 @@ Subcell Index     | Int
 Data              | [SqImageSample]
 
 Table 1: The data stored in a _sample point_.
+
 Node Data           | Type
 -----               | -----
 Min Position        | Vec2D
