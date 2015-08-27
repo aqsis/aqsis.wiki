@@ -16,7 +16,7 @@ We need a way of assigning fine visibility control to primitives within the scen
 
 The proposal is to provide a mechanism to assign **“grouping”** to primitives in the scene, then determine in the attribute that initiates an extra pass the **“subset”** of those groups to consider during rendering. This proposal has the advantage that it uses common functionality offered by other renderers, and therefore likely to be offered by tool integrations. In addition, the grouping mechanism applies equally well to raytracing when it becomes available, with the `trace()` [RSL](RSL) function allowing specification of a **“subset”** option.
 
-1. A “grouping” attribute can optionally be applied to primitives with a “string membership” property to control the groups that the primitive(s) are a member of. The “membership” property is a string that contains a list of group names, separated by either a space or a ,. The list can optionally be prepended by a + or a - to indicate that the group names in the list should be added to or removed from any existing group names.
+1. A **“grouping”** attribute can optionally be applied to primitives with a **“string membership”** property to control the groups that the primitive(s) are a member of. The **“membership”** property is a string that contains a list of group names, separated by either a space or a **,**. The list can optionally be prepended by a **+** or a **-** to indicate that the group names in the list should be added to or removed from any existing group names.
 
     ```
     Attribute "grouping" "string membership" ["shadowpass1"]
@@ -26,7 +26,7 @@ The proposal is to provide a mechanism to assign **“grouping”** to primitive
     Attribute "grouping" "string membership" ["-shadowpass2"]
     ```
 
-2. The “autoshadows” (the only current auto* pass available) attribute can optionally include a property, “subset” that defines the group names that should be included in the shadow pass.
+2. The **“autoshadows”** (the only current auto\* pass available) attribute can optionally include a property, **“subset”** that defines the group names that should be included in the shadow pass.
 
     ```
     Attribute "autoshadows" "string shadowmapname" ["shadow1.map"] "string subset" ["shadowpass1"]
