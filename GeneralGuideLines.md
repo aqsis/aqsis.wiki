@@ -2,7 +2,7 @@
 
 ## Submitting Patches
 
-> This section applies only when working with the source tarball, see [Git Best Practices](#Git Best Practices) when working with a clones git repository
+> This section applies only when working with the source tarball, see [Git Best Practices](#git-best-practices) when working with a clones git repository
 
 So, you've identified a simple problem, and you're about to post a message to the mailing list to let us know … well hold on there, buckaroo! Have you considered just submitting a patch?
 
