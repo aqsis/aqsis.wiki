@@ -94,11 +94,11 @@ private:
 
 ### Weak pointers
 
-Weak pointers are a very powerful mechanism for implementing complex data structures. A shared_ptr (or “strong pointer”) owns a reference to some object. When that reference count reaches zero (i.e. the last shared_ptr disappears), the object is freed. This causes problems, for example, in cyclic data structures, or in data structures which aren't naturally cyclic but where a cycle is needed as an implementation detail.
+Weak pointers are a very powerful mechanism for implementing complex data structures. A shared_ptr (or “strong pointer”) owns a reference to some object. When that reference count reaches zero (i.e. the last `shared_ptr` disappears), the object is freed. This causes problems, for example, in cyclic data structures, or in data structures which aren't naturally cyclic but where a cycle is needed as an implementation detail.
 
 This happens in Aqsis, for example, in the implementation of CSG trees. Aqsis stores its CSG trees upside-down, so a node “owns” its parent. However, CSG nodes still need a pointer to their children. This cannot be an owning pointer, otherwise there would be a cycle in the graph and the tree would never get freed.
 
-A `weak_ptr` is a non-owning pointer. If you need to access the object, it can be converted into a `shared_ptr` (as with enable_shared_from_this above). However, its main interesting feature is that when the object that it points to is destroyed (i.e. when the last `shared_ptr` disappears), the `weak_ptr` is automatically invalidated. Conceptually, it gets set to `NULL`. This is safer than a raw pointer because it cannot be used on an object which has been freed. In Aqsis, then, a CSG node holds an owning pointer to its parent and weak pointers to its children.
+A `weak_ptr` is a non-owning pointer. If you need to access the object, it can be converted into a `shared_ptr` (as with `enable_shared_from_this` above). However, its main interesting feature is that when the object that it points to is destroyed (i.e. when the last `shared_ptr` disappears), the `weak_ptr` is automatically invalidated. Conceptually, it gets set to `NULL`. This is safer than a raw pointer because it cannot be used on an object which has been freed. In Aqsis, then, a CSG node holds an owning pointer to its parent and weak pointers to its children.
 
 Weak pointers are actually quite rare. Generally if you have a pointer to an object, it's because you need access to the object that it points to. In those situations where you need them, however, you really need them.
 
