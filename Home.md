@@ -6,7 +6,7 @@ Before editing/submitting any content be sure to read the information on the Ind
 ## Getting Started Developing Aqsis
 
  * [Source Tree](wiki/SourceTree) - A guide to the aqsis source tree layout.
- * [General Guidelines](wiki/GeneralGuideLines) - Tips on creating patches, branching sources and so on.
+ * [General Guidelines](wiki/General-Guidelines) - Tips on creating patches, branching sources and so on.
  * [Coding Guidelines](wiki/Coding-Guidelines) - Coding standards/styles and related information.
  * [Regression Testing](wiki/RegressionTesting) - Using the regression testing suite and writing new test cases.
  * [Performance Testing](wiki/PerformanceTesting) - Guidelines for testing aqsis performance.
