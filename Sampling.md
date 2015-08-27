@@ -125,8 +125,12 @@ Issues still remain as to how to implement DoF on top of this (the existing proc
 
 ***
 
-<a name="#fn1">1)</a> renderer/render/occlusion.h
-<a name="#fn2">2)</a> renderer/render/occlusion.cpp@CqOcclusionTree::SampleMPG
-<a name="#fn3">3)</a> renderer/render/renderer.h@CqRenderer::GetCircleOfConfusion
-<a name="#fn4">4)</a> , <a name="#fn6">6)</a> renderer/render/imagepixel.cpp@CqImagePixel::InitialiseSamples
-<a name="#fn5">5)</a> renderer/render/imagepixel.h@CqImagePixel::ProjectToCircle</a>
+<a name="fn1">1)</a> [occlusion.h](../blob/master/libs/core/occlusion.h)
+
+<a name="fn2">2)</a> [occlusion.cpp](../blob/master/libs/core/occlusion.cpp)@CqOcclusionTree::SampleMPG
+
+<a name="fn3">3)</a> [renderer.h](../blob/master/libs/core/renderer.h)@CqRenderer::GetCircleOfConfusion
+
+<a name="fn4">4)</a>, <a name="#fn6">6)</a> [imagepixel.cpp](../blob/master/libs/core/imagepixel.cpp)@CqImagePixel::InitialiseSamples
+
+<a name="fn5">5)</a> [imagepixel.h](../blob/master/libs/core/imagepixel.h)@CqImagePixel::ProjectToCircle
