@@ -33,12 +33,12 @@ Some tools that may be able to form the basis of the review process are shown be
 Below is a table _(err… well, maybe one day)_, containing specific aspects of coding style which the Aqsis code base should conform to.
 
 * Code formatting - via A-Style
-* [Exception usage and handling] - We need a consistent, standardized approach to using exceptions
-* [Type usage] - use of Aqsis typedefs, correct signed vs. unsigned usage, correct use of integer and floating point types
-* [String usage]
-* [Logging] - Make sure the logging sub system is being used, and that log message are at a suitable priority
+* [Exception usage and handling]() - We need a consistent, standardized approach to using exceptions
+* [Type usage]() - use of Aqsis typedefs, correct signed vs. unsigned usage, correct use of integer and floating point types
+* [String usage]()
+* [Logging]() - Make sure the logging sub system is being used, and that log message are at a suitable priority
 * Default case in switch statements - Make sure it does the right thing - (ignore, exception, log, whichever is relevant)
-* [Useful destructors]
+* [Useful destructors]()
 * Correct `boost::shared_ptr`/`weak_ptr` usage
 * Perhaps additional `typedefs` to better integrate external types such as `boost::shared_ptr`
 
