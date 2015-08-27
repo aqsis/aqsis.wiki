@@ -8,9 +8,9 @@ Before editing/submitting any content be sure to read the information on the Ind
  * [Source Tree](wiki/SourceTree) - A guide to the aqsis source tree layout.
  * [General Guidelines](wiki/General-Guidelines) - Tips on creating patches, branching sources and so on.
  * [Coding Guidelines](wiki/Coding-Guidelines) - Coding standards/styles and related information.
- * [Regression Testing](wiki/RegressionTesting) - Using the regression testing suite and writing new test cases.
- * [Performance Testing](wiki/PerformanceTesting) - Guidelines for testing aqsis performance.
- * [How to Contribute](wiki/HowToContribute) - How to contribute code to the Aqsis project.
+ * [Regression Testing](wiki/Regression-Testing) - Using the regression testing suite and writing new test cases.
+ * [Performance Testing](wiki/Performance-Testing) - Guidelines for testing aqsis performance.
+ * [How to Contribute](wiki/How-To-Contribute) - How to contribute code to the Aqsis project.
 
 ### Advanced Topics
 
