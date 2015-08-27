@@ -39,5 +39,6 @@
 7. An official build of all supported platforms is triggered on the build system.
 8. The release is uploaded to the appropriate location (**more information**).
 
------------------------------------------------------------------------------------------
+***
+
 <a name="#fn1">1)</a> need more information for different distribution mechanisms here
