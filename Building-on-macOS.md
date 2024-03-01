@@ -52,8 +52,8 @@ If you don't want to build all the things that require the optional dependencies
 
 * Can't find Qt5.  
     The current reliance on Qt version 5, which Homebrew installs but doesn't link due to 6 being the default. To overcome this, run ccmake and set the 'Qt5_DIR' value manual, normally '/opt/homebrew/opt/qt@5/lib/cmake/Qt5'. If this doesn't work, run `brew info qt@5` to find where it's installed on your machine.
-* Boost complains about deprecated timer implementation.  
-    Add the following to the CMAKE_CXX_FLAGS setting in ccmake: `-D BOOST_TIMER_ENABLE_DEPRECATED`
+* TIFF library has a conflict with the type definition of uint64_t.  
+    CMake may be finding the wrong TIFF library, make sure in ccmake that it's pointing to the Homebrew version.
 
 The result once complete will be a Makefile in the build directory. If everything is ok, running make will now build the project.
 
