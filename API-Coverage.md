@@ -1,9 +1,9 @@
 | Key ||
---- | ---
-x   | Supported
--   | Not Supported, will cause a RIB processing error
-i   | Supported but not implemented, will be quietly ignored
-w   | Supported but not implemented, will issue a warning
+| --- | --- |
+| x   | Supported |
+| -   | Not Supported, will cause a RIB processing error |
+| i   | Supported but not implemented, will be quietly ignored |
+| w   | Supported but not implemented, will issue a warning |
 
 RI Call | Status | Notes
 ------- | ------ | -----
